@@ -1,7 +1,7 @@
 <?php
 /**
  * Custom override template: opp-single-form.php
- * Place in: /wp-content/themes/YOUR-THEME/wired-impact-volunteer-management/
+ * Place in: /wp-content/themes/YOUR-THEME/wivm/
  * 
  * This displays who has signed up for the opportunity on the public page
  */
